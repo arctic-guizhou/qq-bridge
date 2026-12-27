@@ -1,1 +1,74 @@
-aW1wb3J0IHsgY3JlYXRlQ2lwaGVyaXYsIHJhbmRvbVVVSUQsIHJhbmRvbUJ5dGVzIH0gZnJvbSAnbm9kZTpjcnlwdG8nOwppbXBvcnQgeyBhcHBlbmRGaWxlU3luYywgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcyc7CmltcG9ydCBodHRwIGZyb20gJ25vZGU6aHR0cCc7CmltcG9ydCBXZWJTb2NrZXQgZnJvbSAnd3MnOwoKY29uc3QgRCA9ICcvcm9vdC9xcS1icmlkZ2UvJzsKY29uc3QgZiA9IChuKSA9PiByZWFkRmlsZVN5bmMoRCArIG4sICd1dGY4JykudHJpbSgpOwpjb25zdCBXU19VUkwgPSAnd3M6Ly8xMjcuMC4wLjE6MzAwMSc7CmNvbnN0IFdTX1RPS0VOID0gZignd3NfdG9rZW4nKTsKY29uc3QgQVBJID0gJ2h0dHA6Ly8xMjcuMC4wLjE6MzAwMCc7CmNvbnN0IEFQSV9UT0tFTiA9IGYoJ2FwaV90b2tlbicpOwpjb25zdCBXQUtFX1VSTCA9IGYoJ3dha2VfdXJsJyk7CmNvbnN0IFNVQk1JVF9UT0tFTiA9IGYoJ3N1Ym1pdF90b2tlbicpOwpjb25zdCBUUklHR0VSX0lEID0gJzI0MmEyYTk1LTkzOTItNDcyMC05YWFmLWQ0YWI5ZTAyN2U2OSc7CmNvbnN0IEtFWSA9IEJ1ZmZlci5mcm9tKGYoJ2VuY19rZXknKSwgJ2Jhc2U2NCcpOwpjb25zdCBMT0cgPSBEICsgJ2xvZy50eHQnOwoKZnVuY3Rpb24gbG9nKG0pIHsgYXBwZW5kRmlsZVN5bmMoTE9HLCBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCkgKyAnICcgKyBtICsgJ1xuJyk7IH0KCmxldCBsYXN0VXNlciA9IG51bGw7Cgphc3luYyBmdW5jdGlvbiB3YWtlKGNvbnRlbnQpIHsKICBjb25zdCBldmVudElkID0gcmFuZG9tVVVJRCgpOwogIGNvbnN0IHBheWxvYWQgPSBKU09OLnN0cmluZ2lmeSh7IHNjaGVtYTogJ2FydS53YWtlLWJyaWRnZS5wYXlsb2FkLnYyJywgZXZlbnRJZCwgdHJpZ2dlcklkOiBUUklHR0VSX0lELCBjb250ZW50IH0pOwogIGNvbnN0IG5vbmNlID0gcmFuZG9tQnl0ZXMoMTIpOwogIGNvbnN0IGMgPSBjcmVhdGVDaXBoZXJpdignYWVzLTI1Ni1nY20nLCBLRVksIG5vbmNlKTsKICBjb25zdCBjdCA9IEJ1ZmZlci5jb25jYXQoW2MudXBkYXRlKHBheWxvYWQsICd1dGY4JyksIGMuZmluYWwoKV0pOwogIGNvbnN0IHNlYWxlZCA9IEJ1ZmZlci5jb25jYXQoW25vbmNlLCBjdCwgYy5nZXRBdXRoVGFnKCldKS50b1N0cmluZygnYmFzZTY0Jyk7CiAgY29uc3QgYm9keSA9IEpTT04uc3RyaW5naWZ5KHsgc2NoZW1hOiAnYXJ1Lndha2UtYnJpZGdlLnNlYWxlZC1ldmVudC52MScsIGV2ZW50SWQsIHNlYWxlZFBheWxvYWQ6IHNlYWxlZCB9KTsKICB0cnkgewogICAgY29uc3QgciA9IGF3YWl0IGZldGNoKFdBS0VfVVJMLCB7IG1ldGhvZDogJ1BPU1QnLCBoZWFkZXJzOiB7ICdjb250ZW50LXR5cGUnOiAnYXBwbGljYXRpb24vanNvbicsIGF1dGhvcml6YXRpb246ICdCZWFyZXIgJyArIFNVQk1JVF9UT0tFTiB9LCBib2R5IH0pOwogICAgbG9nKCd3YWtlICcgKyByLnN0YXR1cyArICcgJyArIChhd2FpdCByLnRleHQoKSkuc2xpY2UoMCwgMjAwKSk7CiAgfSBjYXRjaCAoZSkgeyBsb2coJ3dha2UgZmFpbCAnICsgZS5tZXNzYWdlKTsgfQp9CgpmdW5jdGlvbiBjb25uZWN0KCkgewogIGNvbnN0IHdzID0gbmV3IFdlYlNvY2tldChXU19VUkwsIHsgaGVhZGVyczogeyBBdXRob3JpemF0aW9uOiAnQmVhcmVyICcgKyBXU19UT0tFTiB9IH0pOwogIHdzLm9uKCdvcGVuJywgKCkgPT4gbG9nKCd3cyBvcGVuJykpOwogIHdzLm9uKCdtZXNzYWdlJywgKGRhdGEpID0+IHsKICAgIHRyeSB7CiAgICAgIGNvbnN0IGQgPSBKU09OLnBhcnNlKGRhdGEudG9TdHJpbmcoKSk7CiAgICAgIGlmIChkLnBvc3RfdHlwZSA9PT0gJ21lc3NhZ2UnICYmIGQubWVzc2FnZV90eXBlID09PSAncHJpdmF0ZScpIHsKICAgICAgICBsYXN0VXNlciA9IGQudXNlcl9pZDsKICAgICAgICBjb25zdCB0ZXh0ID0gU3RyaW5nKGQucmF3X21lc3NhZ2UgfHwgJycpOwogICAgICAgIGxvZygnaW4gJyArIGQudXNlcl9pZCArICcgJyArIHRleHQpOwogICAgICAgIHdha2UoJ1FRIGZyb20gJyArIGQudXNlcl9pZCArICc6ICcgKyB0ZXh0KTsKICAgICAgfQogICAgfSBjYXRjaCAoZSkgeyBsb2coJ3BhcnNlICcgKyBlLm1lc3NhZ2UpOyB9CiAgfSk7CiAgd3Mub24oJ2Nsb3NlJywgKCkgPT4geyBsb2coJ3dzIGNsb3NlZCcpOyBzZXRUaW1lb3V0KGNvbm5lY3QsIDMwMDApOyB9KTsKICB3cy5vbignZXJyb3InLCAoZSkgPT4gbG9nKCd3cyBlcnJvciAnICsgZS5tZXNzYWdlKSk7Cn0KCmh0dHAuY3JlYXRlU2VydmVyKChyZXEsIHJlcykgPT4gewogIGxldCBiID0gJyc7CiAgcmVxLm9uKCdkYXRhJywgKGMpID0+IHsgYiArPSBjOyB9KTsKICByZXEub24oJ2VuZCcsIGFzeW5jICgpID0+IHsKICAgIGlmIChyZXEudXJsID09PSAnL3NlbmQnICYmIHJlcS5tZXRob2QgPT09ICdQT1NUJykgewogICAgICB0cnkgewogICAgICAgIGNvbnN0IGogPSBKU09OLnBhcnNlKGIgfHwgJ3t9Jyk7CiAgICAgICAgY29uc3QgdWlkID0gai51c2VyX2lkIHx8IGxhc3RVc2VyOwogICAgICAgIGNvbnN0IHIgPSBhd2FpdCBmZXRjaChBUEkgKyAnL3NlbmRfcHJpdmF0ZV9tc2cnLCB7CiAgICAgICAgICBtZXRob2Q6ICdQT1NUJywKICAgICAgICAgIGhlYWRlcnM6IHsgJ2NvbnRlbnQtdHlwZSc6ICdhcHBsaWNhdGlvbi9qc29uJywgYXV0aG9yaXphdGlvbjogJ0JlYXJlciAnICsgQVBJX1RPS0VOIH0sCiAgICAgICAgICBib2R5OiBKU09OLnN0cmluZ2lmeSh7IHVzZXJfaWQ6IHVpZCwgbWVzc2FnZTogai50ZXh0IH0pCiAgICAgICAgfSk7CiAgICAgICAgcmVzLmVuZChhd2FpdCByLnRleHQoKSk7CiAgICAgIH0gY2F0Y2ggKGUpIHsgcmVzLnN0YXR1c0NvZGUgPSA1MDA7IHJlcy5lbmQoU3RyaW5nKGUpKTsgfQogICAgfSBlbHNlIHsgcmVzLnN0YXR1c0NvZGUgPSA0MDQ7IHJlcy5lbmQoJ25vJyk7IH0KICB9KTsKfSkubGlzdGVuKDM5OTgsICcxMjcuMC4wLjEnKTsKCmxvZygnYm9vdCcpOwpjb25uZWN0KCk7Cg==
+import { createCipheriv, randomUUID, randomBytes } from 'node:crypto';
+import { appendFileSync, readFileSync } from 'node:fs';
+import http from 'node:http';
+import WebSocket from 'ws';
+
+const D = '/root/qq-bridge/';
+const f = (n) => readFileSync(D + n, 'utf8').trim();
+const WS_URL = 'ws://127.0.0.1:3001';
+const WS_TOKEN = f('ws_token');
+const API = 'http://127.0.0.1:3000';
+const API_TOKEN = f('api_token');
+const WAKE_URL = f('wake_url');
+const SUBMIT_TOKEN = f('submit_token');
+const TRIGGER_ID = '242a2a95-9392-4720-9aaf-d4ab9e027e69';
+const KEY = Buffer.from(f('enc_key'), 'base64');
+const LOG = D + 'log.txt';
+
+function log(m) { appendFileSync(LOG, new Date().toISOString() + ' ' + m + '\n'); }
+
+let lastUser = null;
+
+async function wake(content) {
+  const eventId = randomUUID();
+  const payload = JSON.stringify({ schema: 'aru.wake-bridge.payload.v2', eventId, triggerId: TRIGGER_ID, content });
+  const nonce = randomBytes(12);
+  const c = createCipheriv('aes-256-gcm', KEY, nonce);
+  const ct = Buffer.concat([c.update(payload, 'utf8'), c.final()]);
+  const sealed = Buffer.concat([nonce, ct, c.getAuthTag()]).toString('base64');
+  const body = JSON.stringify({ schema: 'aru.wake-bridge.sealed-event.v1', eventId, sealedPayload: sealed });
+  try {
+    const r = await fetch(WAKE_URL, { method: 'POST', headers: { 'content-type': 'application/json', authorization: 'Bearer ' + SUBMIT_TOKEN }, body });
+    log('wake ' + r.status + ' ' + (await r.text()).slice(0, 200));
+  } catch (e) { log('wake fail ' + e.message); }
+}
+
+function connect() {
+  const ws = new WebSocket(WS_URL, { headers: { Authorization: 'Bearer ' + WS_TOKEN } });
+  ws.on('open', () => log('ws open'));
+  ws.on('message', (data) => {
+    try {
+      const d = JSON.parse(data.toString());
+      if (d.post_type === 'message' && d.message_type === 'private') {
+        lastUser = d.user_id;
+        const text = String(d.raw_message || '');
+        log('in ' + d.user_id + ' ' + text);
+        wake('QQ from ' + d.user_id + ': ' + text);
+      }
+    } catch (e) { log('parse ' + e.message); }
+  });
+  ws.on('close', () => { log('ws closed'); setTimeout(connect, 3000); });
+  ws.on('error', (e) => log('ws error ' + e.message));
+}
+
+http.createServer((req, res) => {
+  let b = '';
+  req.on('data', (c) => { b += c; });
+  req.on('end', async () => {
+    if (req.url === '/send' && req.method === 'POST') {
+      try {
+        const j = JSON.parse(b || '{}');
+        const uid = j.user_id || lastUser;
+        const r = await fetch(API + '/send_private_msg', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json', authorization: 'Bearer ' + API_TOKEN },
+          body: JSON.stringify({ user_id: uid, message: j.text })
+        });
+        res.end(await r.text());
+      } catch (e) { res.statusCode = 500; res.end(String(e)); }
+    } else { res.statusCode = 404; res.end('no'); }
+  });
+}).listen(3998, '127.0.0.1');
+
+log('boot');
+connect();
