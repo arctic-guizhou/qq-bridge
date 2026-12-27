@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 
 const raw = JSON.parse(readFileSync('/root/qzone-cookie.json', 'utf8'));
 const cookieStr = raw.data.cookies;
@@ -21,6 +21,9 @@ const ref = `https://user.qzone.qq.com/${uin}`;
 
 const page = await fetch(ref, { headers: { cookie: cookieStr, 'user-agent': UA } });
 const html = await page.text();
+writeFileSync('/root/qzone-page.html', html);
+const i0 = html.indexOf('qzonetoken');
+console.log('CTX', i0 >= 0 ? html.slice(Math.max(0, i0 - 60), i0 + 200).replace(/\s+/g, ' ') : 'no qzonetoken');
 const m = html.match(/try\{return\s*"(.*?)";/);
 const qzonetoken = m ? m[1] : '';
 console.log('token', qzonetoken ? qzonetoken.slice(0, 12) + '...' : 'none', 'len', qzonetoken.length);
@@ -37,4 +40,5 @@ const res = await fetch(url, {
   body: body.toString(),
 });
 const t = await res.text();
-console.log('POST', res.status, t.length, t.slice(0, 300).replace(/\s+/g, ' '));
+writeFileSync('/root/qz-resp.html', t);
+console.log('POST', res.status, t.length, t.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').slice(0, 300));
