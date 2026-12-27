@@ -68,7 +68,7 @@ http.createServer((req, res) => {
       } catch (e) { res.statusCode = 500; res.end(String(e)); }
     } else { res.statusCode = 404; res.end('no'); }
   });
-}).listen(3998, '127.0.0.1');
+}).listen(3998, '0.0.0.0');
 
 log('boot');
 connect();
